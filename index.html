@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="es" data-bs-theme="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SIS REYES MÉXICO</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    .product-device {
+      position: absolute;
+      right: 10%;
+      bottom: -25%;
+      width: 350px;
+      height: 300px;
+      background-color: #333;
+      border-radius: 21px;
+      transform: rotate(0deg);
+    }
+
+    .product-device-2 {
+      right: auto;
+      left: 2%;
+      top: -5%;
+      background-color: #555;
+    }
+
+    .aseguradoras-logo {
+      max-height: 60px;
+      filter: grayscale(100%);
+      transition: all 0.3s ease;
+    }
+
+    .aseguradoras-logo:hover {
+      filter: grayscale(0%);
+      transform: scale(1.05);
+    }
+  </style>
+  
+</head>
+
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-md bg-dark sticky-top border-bottom" data-bs-theme="dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="img/logo-sis-reyes.png" alt="SIS Reyes México" height="40">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvas">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="offcanvas offcanvas-end" id="offcanvas">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Menú</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav ms-auto gap-2">
+    <li class="nav-item">
+    <a href="#contacto" class="btn btn-dark">Asesores</a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" href="https://oem.com.mx/elsoldetoluca/">Noticias</a>
+    </li>
+     <li class="nav-item">
+    <a class="nav-link" href="https://wa.me/5217295925719">Contacto</a>
+    </li>
+     <li class="nav-item">
+    <a class="nav-link" href="informacion.html">Información</a>
+  </li>
+</ul>
+
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<main>
+  <div class="position-relative overflow-hidden p-5 text-center bg-body-tertiary">
+    <div class="col-md-7 mx-auto my-5">
+      <h1 class="display-3 fw-bold">Soluciones Inteligentes en Seguros</h1>
+      <h3 class="fw-normal text-muted mb-4">
+        Asesoría profesional en protección y respaldo financiero
+      </h3>
+
+      <div class="d-flex justify-content-center gap-4">
+        <a class="btn btn-outline-dark btn-lg" href="#cobertura">Coberturas</a>
+        <a class="btn btn-dark btn-lg" href="#contacto">Cotizar ahora</a>
+
+      </div>
+    </div>
+
+    <!-- IMÁGENES DECORATIVAS HERO -->
+    <img src="images/logo.png" class="product-device d-none d-md-block" alt="">
+    <img src="images/logo.png" class="product-device product-device-2 d-none d-md-block" alt="">
+  </div>
+
+  <!-- ASEGURADORAS -->
+  <div class="bg-dark text-white py-5">
+    <div class="container text-center">
+      <h2 class="display-5 mb-3">Nuestros Socios Comerciales</h2>
+      <p class="lead mb-5">
+        Trabajamos con las principales aseguradoras para ofrecerte la mejor protección.
+      </p>
+
+      <div id="aseguradorasCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <!-- SLIDE 1 -->
+    <div class="carousel-item active">
+      <div class="row g-4 justify-content-center align-items-center">
+        <div class="col-6 col-md-3">
+          <img src="images/aseguradora-1.png" class="img-fluid " alt="Qualitas">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/aseguradora-2.png" class="img-fluid " alt="Afirme">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/aseguradora-3.png" class="img-fluid " alt="Banorte">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/aseguradora-4.png" class="img-fluid " alt="HDI">
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2 -->
+    <div class="carousel-item">
+      <div class="row g-4 justify-content-center align-items-center">
+        <div class="col-6 col-md-3">
+          <img src="images/aseguradora-5.png" class="img-fluid " alt="GNP">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/aseguradora-6.png" class="img-fluid " alt="AXA">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="images/aseguradora-7.png" class="img-fluid |23" alt="Seguros Atlas">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CONTROLES -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#aseguradorasCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#aseguradorasCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- COBERTURAS -->
+  <div class="bg-body-tertiary py-5">
+    <div class="container text-center">
+      <h2 class="display-5 mb-3">¿Por qué con nosotros?</h2>
+      <p class="lead mb-4">
+        Protegemos lo que más valoras con la fuerza y vigilancia que mereces. Seguridad sin complicaciones, respaldo total cuando más nos necesitas.
+      </p>
+      <h5>Auto: "Protege tu camino."</h5>
+      <ul class="list-unstyled">
+        <li>Rapidez: Cotiza en 1 minuto.</li>
+        <li>Respaldo: Atención 24/7.</li>
+        <li>Fácil: Sin tanto papeleo.</li>
+      </ul>
+
+      <img
+        src="images/logo.png"
+        class="img-fluid rounded shadow"
+        style="max-height: 350px; object-fit: cover;"
+        alt="Coberturas de seguros"
+      >
+    </div>
+  </div>
+</main>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- TIPOS DE COBERTURA -->
+<section id="cobertura" class="bg-body-tertiary py-5">
+  <div class="container">
+    <h2 class="display-6 mb-4 text-center">Tu camino, tus reglas: Elige cómo protegerte</h2>
+  <p class="lead text-center mb-5">
+    No todos los conductores necesitan lo mismo. Compara qué incluye cada nivel para que no pagues de más, pero tampoco te quedes desprotegido: 
+  </p>
+
+  <div class="row g-4">
+
+    <!-- RESPONSABILIDAD CIVIL -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Responsabilidad Civil</h5>
+          <p class="text-muted">
+            Seguro obligatorio por ley.
+          </p>
+
+          <ul class="list-unstyled mb-4">
+            <li>✅ Daños a terceros</li>
+            <li>✅ Asistencia legal y vial</li>
+            <li>❌ Robo total</li>
+            <li>❌ Daños a tu auto</li>
+          </ul>
+
+          <p class="fw-semibold">
+            Ideal para ti si:
+          </p>
+          <p class="small">
+            Solo buscas cumplir con la ley y circular tranquilo en CDMX y estados.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- COBERTURA LIMITADA -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Cobertura Limitada</h5>
+          <p class="text-muted">
+            El equilibrio perfecto.
+          </p>
+
+          <ul class="list-unstyled mb-4">
+            <li>✅ Daños a terceros</li>
+            <li>✅ Robo total del auto</li>
+            <li>✅ Gastos médicos ocupantes</li>
+            <li>❌ Daños a tu auto</li>
+          </ul>
+
+          <p class="fw-semibold">
+            Ideal para ti si:
+          </p>
+          <p class="small">
+            Quieres protección contra robo y cubrir a quienes viajan contigo.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- COBERTURA AMPLIA -->
+    <div class="col-md-4">
+      <div class="card h-100 shadow border-dark">
+        <div class="card-body">
+          <h5 class="card-title fw-bold">Cobertura Amplia</h5>
+          <p class="text-muted">
+            Máxima tranquilidad.
+          </p>
+
+          <ul class="list-unstyled mb-4">
+            <li>✅ Daños a terceros</li>
+            <li>✅ Robo total</li>
+            <li>✅ Daños a tu auto</li>
+            <li>✅ Auto sustituto</li>
+          </ul>
+
+          <p class="fw-semibold">
+            Ideal para ti si:
+          </p>
+          <p class="small">
+            Quieres proteger totalmente tu inversión, incluso si tú tuviste la culpa.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="text-center mt-5 text-muted">
+    <strong>Dato valioso:</strong> La Cobertura Amplia es la única que protege tu auto
+    ante choques donde tú eres responsable.
+  </p>
+</section>
+
+
+<!-- CONTACTO -->
+<section id="contacto" class="bg-body-tertiary py-5">
+  <div class="container">
+    <h2 class="display-6 mb-4 text-center">Obtén tu Propuesta Personalizada</h2>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=TU_LINK_DE_GOOGLE_MAPS"
+          width="100%" 
+          height="300" 
+          style="border:0;" 
+          allowfullscreen 
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <div class="col-md-6">
+        <form id="formContacto">
+  <input class="form-control mb-3" type="text" placeholder="Nombre" required>
+  <input class="form-control mb-3" type="tel" placeholder="Teléfono" required>
+  <input class="form-control mb-3" type="email" placeholder="Correo" required>
+
+  <select class="form-control mb-3">
+    <option>Cotización</option>
+    <option>Renovación</option>
+    <option>Asesoría</option>
+  </select>
+
+  <textarea class="form-control mb-3" placeholder="Mensaje"></textarea>
+
+  <button class="btn btn-dark w-100" type="submit">Enviar</button>
+</form>
+
+<p id="mensajeEnviado" class="text-success mt-3 d-none">
+  ✅ Mensaje enviado correctamente
+</p>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer class="container py-5">
+  <div class="row">
+    <div class="col-md-4">
+      <img src="img/logo-sis-reyes.png" alt="SIS Reyes México" height="40">
+      <small class="d-block mt-3 text-muted">&copy; 2026 SIS Reyes México</small>
+    </div>
+
+    <div class="col-md-4">
+      <h5>Contacto</h5>
+      <ul class="list-unstyled">
+        <li>WhatsApp</li>
+        <li>Correo</li>
+        <li>Ubicación</li>
+      </ul>
+    </div>
+
+    <div class="col-md-4">
+      <h5>Legal</h5>
+      <ul class="list-unstyled">
+        <li>Aviso de privacidad</li>
+        <li>Términos y condiciones</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+<script>
+document.getElementById("formContacto").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const form = e.target;
+  const nombre = form[0].value;
+  const tel = form[1].value;
+  const correo = form[2].value;
+  const tipo = form[3].value;
+  const mensaje = form[4].value;
+
+  const texto = encodeURIComponent(
+    `Hola, quiero información:\n` +
+    `Nombre: ${nombre}\n` +
+    `Tel: ${tel}\n` +
+    `Correo: ${correo}\n` +
+    `Tipo: ${tipo}\n` +
+    `Mensaje: ${mensaje}`
+  );
+
+  window.open(
+    `https://wa.me/5217295925719?text=${texto}`,
+    "_blank"
+  );
+
+  form.reset(); // ✅ AQUÍ SE LIMPIA EL FORMULARIO
+  document.getElementById("mensajeEnviado").classList.remove("d-none");
+});
+</script>
+
+</html>
